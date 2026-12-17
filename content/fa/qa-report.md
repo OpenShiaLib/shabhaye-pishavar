@@ -5,16 +5,16 @@
 | metric | value |
 |---|---|
 | chapters | 566 |
-| blocks | 13191 |
-| source → extracted chars | 2,682,694 → 2,698,783 (0.0% lost) |
+| blocks | 10891 |
+| source → extracted chars | 1,749,605 → 1,757,588 (0.0% lost) |
 | print page markers | 1997 |
-| footnote refs / bodies | 2240 / 2182 |
+| footnote refs / bodies | 2265 / 2258 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (16)
+## Warnings (15)
 
 - duplicate chapter title x3: مشخصات کتاب
 - duplicate chapter title x3: فهرست مطالب
@@ -27,11 +27,10 @@
 - duplicate chapter title x2: مقدمه
 - duplicate chapter title x2: قضاوت منصفانه لازم است
 - duplicate chapter title x5: اجازه نامه
-- 33 paragraph(s) shorter than 12 chars — check for fragments
-- 10 chapter(s) with <=2 blocks
-- 1 chapter title(s) repeated as the chapter's first paragraph
+- 68 paragraph(s) shorter than 12 chars — check for fragments
+- 11 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست مطالب; فهرست مطالب; در منابع حدیث منع وصیت
-- 55 footnote reference(s) with no body (first: ch-023: ['5'])
+- 7 footnote reference(s) with no body (first: ch-275: ['١'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
